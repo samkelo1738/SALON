@@ -1,0 +1,122 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: palevioletred;
+    margin: 0;
+    padding: 0;
+    color: #2e2b2b;
+    font-style: italic;
+}
+
+.styles-prices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem auto;
+    width: 80%;
+    background-color: palevioletred;
+}
+
+.column.centered {
+    width: 100%;
+    padding: 1rem;
+    background-color: #b3597d;
+    border-radius: 10px;
+    font-style: italic;
+    text-align: center;
+}
+
+.separator {
+    border: none;
+    height: 2px;
+    background-color: #cc0066;
+    margin: 1rem auto 2rem auto;
+    width: 60%;
+}
+
+.price-table {
+    margin: 0 auto 1rem auto;
+    width: 90%;
+    border-collapse: collapse;
+    font-size: 1rem;
+    color: #333333;
+    font-style: italic;
+}
+
+.price-table th,
+.price-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #dcb6c6;
+    text-align: left;
+    font-weight: bolder;
+}
+
+.price-table th {
+    background-color: #dcb6c6;
+    color: #800040;
+    font-weight: bolder;
+    font-size: 1.1rem;
+}
+
+.info {
+    text-align: center;
+    font-weight: bolder;
+}
+
+h1 {
+    text-align: center;
+}
+
+.announcement {
+    text-align: center;
+    font-weight: bolder;
+}
+
+/* Print Styling */
+@media print {
+    body {
+        background-color: palevioletred !important;
+        color: #2e2b2b !important;
+        font-style: italic;
+        font-size: 11px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .styles-prices,
+    .column.centered {
+        background-color: #b3597d !important;
+        color: #2e2b2b !important;
+        padding: 0.5rem;
+        width: 100%;
+    }
+
+    .price-table {
+        width: 100%;
+        font-size: 10px;
+    }
+
+    .price-table th,
+    .price-table td {
+        padding: 0.3rem;
+        border-bottom: 1px solid #dcb6c6;
+    }
+
+    h1, h2, h3 {
+        font-size: 14px;
+        margin: 0.5rem 0;
+    }
+
+    .info, .announcement {
+        font-size: 11px;
+        margin: 0.5rem 0;
+    }
+
+    table, section {
+        page-break-inside: avoid;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
